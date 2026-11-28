@@ -1,3 +1,16 @@
+> version 1.0.58
+
+- Performance: 3D model previews slow down to 4fps while the camera is still and jump back to 30fps as soon as you move it, so parked models use much less GPU
+- Performance: smaller installer and faster startup
+- New: Live weather switch in Settings -> Performance, so you can turn off weather and location checks anytime
+- Updated: Privacy Policy and Terms of Service updated to v1.5
+- Fixed: Discord login stays linked properly after restarting or switching screens
+- Fixed: FiveM Vehicle Packager puts fxmanifest.lua in the main resource folder so exported cars load straight into a server
+- Fixed: single-file Assetto Corsa GLB exports keep original normals and alpha cutouts
+- Fixed: announcements stay dismissed after you see them instead of showing up again on the next launch
+- Fixed: fire reactions on Autoverse News posts and first-time Speed Typer scores save properly
+- Fixes & performance improvements
+
 > version 1.0.57
 
 - New: both converters take a whole folder now — Add folder… in the Image Converter queues every image inside a folder and its subfolders, and Add a whole folder… in the DDS Converter does the same for .dds textures, so a texture dump no longer has to be picked file by file
