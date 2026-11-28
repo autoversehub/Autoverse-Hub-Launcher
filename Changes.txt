@@ -1,3 +1,13 @@
+> version 1.0.59
+
+- New: Drag and drop .glb, .gltf, or .kn5 models straight into AO Baker and the Assetto Corsa Importer
+- New: Cancel button while converting or previewing large Assetto Corsa tracks so you can stop a long load cleanly anytime
+- Fixed: Opening .glb and .gltf models from Downloads or Desktop in AO Baker and Assetto Corsa Importer no longer fails to load
+- Fixed: DDS Converter handles damaged or unusual .dds textures cleanly without crashing
+- Fixed: Color Attributes Fixer shows a clear message when an unsupported file format is dropped in instead of failing
+- Fixed: Live feeds and community tabs recover automatically if local cache gets out of sync
+- Fixes & performance improvements
+
 > version 1.0.58
 
 - Performance: 3D model previews slow down to 4fps while the camera is still and jump back to 30fps as soon as you move it, so parked models use much less GPU

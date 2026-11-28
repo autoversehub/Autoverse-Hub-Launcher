@@ -1,11 +1,11 @@
 {
-  "version": "1.0.58",
+  "version": "1.0.59",
   "notes": "Read The System Changelog!",
-  "pub_date": "2026-11-28T12:28:31Z",
+  "pub_date": "2026-11-28T13:43:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjZCY0g5L3U4MVNZUlowZVpPempzQSt4MnpqaTlHdlZaOHQ2TU9aREJXZTNVRVBoWDVJNTRTRkFEeVNPMDBYZ3ZrVWk5RXpDWjBUZGxwMGJhSjhIb2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY4ODc5CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNThfeDY0X2VuLVVTLm1zaQo5MEtUT2NqbWFHaWhPZEVqUFM2cU1HcGFjclk4UGF6dHZOamZ3ZlZoSTRpNVBqSm5BZi8zWHB5VGt1K3BtQy9nVVpsYnROa3VlQVJFOTVJeUNhMW9DQT09Cg==",
-      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.58/Autoverse.Hub_1.0.58_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjlCRFpuMmlHSUxNVE96WjBlcm42TFZza1NaTEJKVVhkL1RLWnBmZENtVXo2K21KQU9qTnJQaFExVU9FMnJ2cW5USEx3RzdPTmlYSHlUaTFhcHNZNEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODczNDE5CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNTlfeDY0X2VuLVVTLm1zaQo4Ry92YXdBVk53THZuQ0w2Snh5dXZHNWlvdVdSQkJ6TjV2T3l5RWw3cnZkdkZnN1FKaWFTZzJGTXFJMTVDTnVHai94YnJveW4vUHVpWnRxRHM1WmVCUT09Cg==",
+      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.59/Autoverse.Hub_1.0.59_x64_en-US.msi"
     }
   }
 }
