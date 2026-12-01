@@ -1,3 +1,16 @@
+> version 1.0.60
+
+- New: Auto-Color Studio paints car body, glass, rims, tires, calipers, chrome, carbon, trim, and lights automatically before you import to Roblox Studio, with click-to-reassign in 3D, live PNG livery/wrap previewing, and a 1-click Studio material script
+- New: A-Chassis Prep auto-scales cars to Roblox studs, grounds tires cleanly, separates FL/FR/RL/RR wheels with centered zero-wobble pivots, and measures wheelbase, track width, and wheel radius
+- New: Car Animations to Roblox converts animated car doors, hoods, trunks, pop-up headlights, and spoilers into Roblox-ready Rigged FBX or A-Chassis Motor6D Luau scripts
+- New: 3D Studio Lighting bar in model previews with Showroom, Sunset, Garage, Clay, and Wireframe modes
+- New: 1080p Studio and Transparent PNG snapshot buttons right inside the 3D viewer
+- New: 5 new studio themes in Settings -> Appearance (Carbon, Obsidian, Rosso, Slate, and Monochrome)
+- New: Drag and drop .zip, .dae, .jbeam, or vehicle folders straight into the BeamNG Importer, plus Turntable Export support
+- New: Preview Cache control in Settings -> Performance (auto-capped at 500 MB with one-click Clear)
+- Performance: faster startup and smoother view switching with split app bundles
+- Fixes & performance improvements
+
 > version 1.0.59
 
 - New: Drag and drop .glb, .gltf, or .kn5 models straight into AO Baker and the Assetto Corsa Importer
