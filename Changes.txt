@@ -1,3 +1,13 @@
+> version 1.0.61
+
+- New: Track Studio for Roblox auto-scales huge tracks to 1:1 Roblox studs and slices oversized meshes below the 2048-stud limit so every tile imports as a native MeshPart with full PBR and DoubleSided support
+- New: Compact binary .rbxm road and wall hitbox generator in Track Studio (up to 400k+ smooth WedgeParts in ~2-24 MB instead of multi-GB XML), with Asphalt/Concrete materials, max friction, anti-float wall cleanup, and 1-click direct injection into any existing .rbxl place
+- New: 3D click-to-toggle hitbox picker, Road Only / Road + Walls / Select All presets, Solo Hitboxes view, Studio OBJ (1:1 Alignment) mode, and smooth zoom-to-cursor + WASD fly navigation
+- New: 1-click Autoverse Track Toolkit Roblox Studio plugin installer (RAM-safe Local Tile Hitbox Streamer with auto-resume, Raycast QA Check, Wall Sliver cleanup, automatic MeshPart <-> SpecialMesh conversion with exact position/rotation, and whole-track origin resizer)
+- Improved: GTA San Andreas importer now clearly reports when a .dff or .txd mod is author-locked instead of showing a generic import error
+- Performance: Assetto Corsa .kn5 tracks and cars now preview directly in seconds instead of waiting on a full conversion pass
+- Fixes & performance improvements
+
 > version 1.0.60
 
 - New: Auto-Color Studio paints car body, glass, rims, tires, calipers, chrome, carbon, trim, and lights automatically before you import to Roblox Studio, with click-to-reassign in 3D, live PNG livery/wrap previewing, and a 1-click Studio material script
