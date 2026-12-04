@@ -1,3 +1,15 @@
+> version 1.0.62
+
+- New: Seasonal Winter Mode with live falling snow, subtle frosted titlebar snowdrift, PFP snow cap & crystal badge, smooth fade-in/out transitions, and a 1-click Snowflake toggle in the top bar (plus Settings -> Appearance)
+- New: Winter Frost studio theme and seamless looping 3D Winter Lodge background revealed smoothly as you scroll down the Home screen
+- New: Offline .rbxl Place X-Ray Inspector in Track Studio reads any Roblox place file in seconds without opening Studio and reports MeshParts, WedgeParts, PBR count, and top CanCollide blocker folders
+- New: Auto-clean broken convex-hull Wall and Kerb blockers during 1-click .rbxl Hitbox Injection so highways stay free of invisible walls
+- New: Built-in Live Studio Tile Bridge (127.0.0.1:34998) right inside Track Studio to stream spatial hitbox tiles directly into the Autoverse Track Toolkit Studio plugin
+- New: 1-click Iris-style Playtest Hitbox QA HUD inside Autoverse Track Toolkit (draggable ImGui overlay with live raycast surface stack, FPS, Hitbox X-Ray toggle, and Spot Logger)
+- Improved: Redesigned slow, pixel-centered Under Construction loader that scales cleanly at every UI display size
+- Fixed: Live weather rain and snow animations now start reliably on launch while pausing automatically in the tray
+- Fixes & performance improvements
+
 > version 1.0.61
 
 - New: Track Studio for Roblox auto-scales huge tracks to 1:1 Roblox studs and slices oversized meshes below the 2048-stud limit so every tile imports as a native MeshPart with full PBR and DoubleSided support
