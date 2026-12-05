@@ -1,3 +1,13 @@
+> version 1.0.63
+
+- New (100% Free): YouTube & Audio Cutter + Discord Soundboard — paste any YouTube/SoundCloud link or drop a local video/audio file, pick an exact range on the visual timeline, and export only that clip as 1080p/720p MP4, <=10 MB Discord MP4, <=5s/<=512 KB Discord Soundboard MP3, 320k MP3, Roblox/FiveM OGG, or lossless WAV
+- New (100% Free): Discord Video Shrinker — 1-click two-pass H.264 compression to fit 10 MB (Free), 25 MB, or 50 MB Discord limits with optional resolution downscaling
+- New (100% Free): Roblox Texture Prep — batch-convert DDS/TGA/BMP/WEBP/PNG textures to Roblox-ready <=1024px PNGs in one click
+- New: TunePull Quality & Format Picker + Multi-Song Queue — choose MP3, M4A, OGG, WAV, or FLAC + bitrate (320k/256k/192k/128k) for audio, or Best (up to 4K), 1080p, 720p, or 480p for MP4 video, plus YouTube/SoundCloud playlist expansion (up to 50 tracks)
+- New: Once-per-update "What's New" welcome card on launch with 1-click shortcuts straight into the newest free tools
+- Performance: Major background CPU/GPU & RAM reduction — Autoverse Hub now pauses canvas weather effects, background video, CSS animations, and FPS polling the moment you switch to Chrome or another app, and skips spawning unused background windows (~150-250 MB RAM saved on boot)
+- Fixed: Eliminated repeated background license verification bursts and noisy browser console reports
+
 > version 1.0.62
 
 - New: Seasonal Winter Mode with live falling snow, subtle frosted titlebar snowdrift, PFP snow cap & crystal badge, smooth fade-in/out transitions, and a 1-click Snowflake toggle in the top bar (plus Settings -> Appearance)
