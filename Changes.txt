@@ -1,3 +1,13 @@
+> version 1.0.64
+
+- New: Full Frost Bento UI redesign across the entire Hub with Frost Light and 1-click Obsidian Dark themes, bespoke duotone icons, bubbly spring hover animations, slanted action pills, and floating macOS-style scrollbars
+- New: Customizable Shortcuts card on Home — click + to pin up to 6 of your favorite Free, Pro, Game, or Community tools
+- New: Personal Profile dashboard rows showing live Discord link status, Autoverse Pass remaining time, and 1-click Developer Chat access
+- Improved: Redesigned tabbed Settings workspace (Account, Interface, System, Audio, Files & Logs) and structured Release Notes cards
+- Improved: Unified Frost Bento polish across TunePull, YouTube & Audio Cutter, Discord Video Shrinker, Roblox Texture Prep, Import Probe, Private Notes, A-Chassis Tuner, PC Optimizer, Auto-Color Studio, A-Chassis Prep, Car Animations, Track Studio, Developer Chat, and Suggestions
+- Performance: Isolated 120fps Ambience volume slider and equalizer controls on the Hero Card with zero background re-renders during drag
+- Fixed: Native dropdown contrast in Frost Light & Obsidian Dark, selectable text with 1-click Copy All in legal modals, and horizontal scrollbar flash on hover
+
 > version 1.0.63
 
 - New (100% Free): YouTube & Audio Cutter + Discord Soundboard — paste any YouTube/SoundCloud link or drop a local video/audio file, pick an exact range on the visual timeline, and export only that clip as 1080p/720p MP4, <=10 MB Discord MP4, <=5s/<=512 KB Discord Soundboard MP3, 320k MP3, Roblox/FiveM OGG, or lossless WAV

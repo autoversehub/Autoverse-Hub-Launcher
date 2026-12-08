@@ -1,19 +1,11 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
   "notes": "Read The System Changelog!",
-  "pub_date": "2026-12-05T17:42:00Z",
+  "pub_date": "2026-12-08T18:22:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNnphd1QrOTAzdjdFcjk5ZmdUK0FVL3l1bEFHaWhCQytSWE8xbzBpRFgrVldWTGsyTDZ6MlQrQWZ2OXpwMlN5eC9uNDljODE0SzRHVzVaTkF1THo0QUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkyMjE1CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNjNfeDY0X2VuLVVTLm1zaQpDWnI2a2toam15MWI3dWh0SVVSRzN1UWtmaWlFdlRrYllzMmtaVE12UjlyTGUzYmJXU1R1OHZsckpNSjBKcWJicEJXVVpxVEIrY3VKYXZ5VWpkdFNCUT09Cg==",
-      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.63/Autoverse.Hub_1.0.63_x64_en-US.msi"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjN0T1VueDROanU3MEpvMWprWnZvY2RTaFVTaktDSmcxV016Z2NTeTZVeUw5eG1Menp6OWlOWDRuWGtyaTN3TDZWNW5abjBuYm1ibG1yOWNTaTNhamdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkxNTAxCWZpbGU6QXV0b3ZlcnNlIEh1Yi5hcHAudGFyLmd6CjZ2VnBkdXlvRzJGU2QrMlRpWDVYT2NpQnJWTjVsSVNldEtLMVUvV2k0bldhR0Nic0JtMnZvL21uZTZJMzBnNkVHRzZtaDExdXRSMFlaL1RncVlBMUJRPT0K",
-      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.63/Autoverse.Hub.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjN0T1VueDROanU3MEpvMWprWnZvY2RTaFVTaktDSmcxV016Z2NTeTZVeUw5eG1Menp6OWlOWDRuWGtyaTN3TDZWNW5abjBuYm1ibG1yOWNTaTNhamdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkxNTAxCWZpbGU6QXV0b3ZlcnNlIEh1Yi5hcHAudGFyLmd6CjZ2VnBkdXlvRzJGU2QrMlRpWDVYT2NpQnJWTjVsSVNldEtLMVUvV2k0bldhR0Nic0JtMnZvL21uZTZJMzBnNkVHRzZtaDExdXRSMFlaL1RncVlBMUJRPT0K",
-      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.63/Autoverse.Hub.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNnlDVGFGK1lFZlJDYkVEeXJVRlg1N3RIWjVoWkhWZ0ZCOWZQamI2Wk9OdjBGWmRGdXJnWEI4aFVKL05CYjVNOEhKWWFVb08yWWY0ay81eVh3eDRkRGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI0MDU2CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNjRfeDY0X2VuLVVTLm1zaQpWTHMybXEyYmZWQ0N2aDI5TVpjcDFrWEZCY2VHalZIcXM5Yys4aFRzRGNURmZwV01IWjJEZmRSanRQZXY5TWRZNWcvdDN6dDRITzdzMzJzOStJSG1DUT09Cg==",
+      "url": "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.64/Autoverse.Hub_1.0.64_x64_en-US.msi"
     }
   }
 }
