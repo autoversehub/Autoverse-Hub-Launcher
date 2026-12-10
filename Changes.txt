@@ -1,3 +1,9 @@
+> version 1.0.65
+
+- New (100% Free): Unity Bundle Importer — open unencrypted Unity AssetBundles (.bundle / .unity3d, Unity 2019 through Unity 6, including No Limit Drag Racing 2) natively in-app with LZ4/LZ4HC/LZMA decompression, Android ETC2/ASTC/DXT texture decoding, instant 3D preview, 1-step drag-and-drop, Folder Browser mode, and GLB/FBX/OBJ/PNG export
+- Improved: Clicking the top-right X now quits Autoverse Hub cleanly by default (Close to System Tray is now OFF unless enabled in Settings) and removed the redundant Power button from the Home Profile card
+- Performance & Reliability: Fixed background cloud sync listeners to cut Firestore reads by 99%+, keeping announcements, presence, and leaderboards snappy and reliable
+
 > version 1.0.64
 
 - New: Full Frost Bento UI redesign across the entire Hub with Frost Light and 1-click Obsidian Dark themes, bespoke duotone icons, bubbly spring hover animations, slanted action pills, and floating macOS-style scrollbars
