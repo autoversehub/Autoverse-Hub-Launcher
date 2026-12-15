@@ -1,3 +1,12 @@
+> version 1.0.66
+
+- Fixed (KN5 Big Tracks & 25-30m Hangs): Native multi-core Rust KN5-to-GLB importer & exporter (up to 8 CPU threads, zero ASCII OBJ round-trip, zero Blender needed for unencrypted files), adaptive preview triangle & texture budgeting so mega-tracks never crash with STATUS_BREAKPOINT, zero-RAM disk export for 500 MB+ tracks, and responsive 4-minute fallback timeout
+- Fixed (WebGL Crash-Proofing): Added safe WebGL initialization with automatic low-overhead retry, context-loss recovery, and an inline Frost Bento fallback card so older or hybrid GPUs can keep using every Rust converter/exporter without crashing the Hub
+- New (100% Free): Gear Ratio & Top Speed Calculator with tire sizing, redline, 4 presets, interactive RPM-vs-Speed shift-drop chart, and 1-click Copy for Roblox A-Chassis Lua and Assetto Corsa drivetrain.ini
+- New (Games): Apex Drift (60 FPS midnight arcade drift runner with 3 circuits, 3 car specs, combo multipliers, skid marks, smoke & WebAudio engine synth) and Apex Lights (F1 5-red-lights launch reaction challenge with jump-start detection & history chart)
+- Improved: Unity Bundle Importer now supports multi-CAB Unity scenes (BuildPlayer-*.sharedAssets), Unity 5.6 UV0 mapping, DXT5nm normal maps, alpha cutout/blend, and UV tiling
+- Improved: Added 8 new languages (11 total, including Arabic & Kurdish RTL), redesigned the Update & Crash screens in Frost Bento, and fixed Liquid & dark-theme active pill contrast, toggle switches, slider tracks, and native dropdowns
+
 > version 1.0.65
 
 - New (100% Free): Unity Bundle Importer — open unencrypted Unity AssetBundles (.bundle / .unity3d, Unity 2019 through Unity 6, including No Limit Drag Racing 2) natively in-app with LZ4/LZ4HC/LZMA decompression, Android ETC2/ASTC/DXT texture decoding, instant 3D preview, 1-step drag-and-drop, Folder Browser mode, and GLB/FBX/OBJ/PNG export
