@@ -1,3 +1,11 @@
+> version 1.0.67
+
+- New (100% Free): Assetto Corsa data.acd Inspector, Live Editor & Repacker â€” decrypt and unpack car physics archives (or unpacked data/ folders), edit any INI/LUT file inline, repack back into an encrypted data.acd, and send straight into Gear Ratio Calculator or A-Chassis 1.7.2 in one click
+- New (100% Free): A-Chassis 1.7.2 Full Tune Builder & Live Desmos Torque/HP Dyno Visualizer â€” build complete Roblox A-Chassis 1.7.2 Tune modules with 5 starter presets, interactive RPM/HP/Torque dyno graph (with optional AC power.lut overlay), plus Paste/Import Lua to load and auto-upgrade legacy 6C/1.5/1.6.3/1.7 scripts to 1.7.2
+- New (100% Free): Lossless Assetto Corsa .KN5 Texture & Material Repacker â€” open any .kn5 car or track in milliseconds, extract or swap embedded DDS/PNG textures, tweak material shaders and properties, and repack cleanly while preserving all 3D meshes, bone weights, wheel dummies, and CSP configs byte-for-byte
+- Improved: Gear Ratio & Top Speed Calculator now includes an editable Reverse ratio and exports exact A-Chassis 1.7.2 Tune.Ratios syntax
+- Fixed: Overhauled Apex Drift physics for true momentum-based controllable drifting with wider tracks, balanced speeds, and a skid-mark rendering crash fix
+
 > version 1.0.66
 
 - Fixed (KN5 Big Tracks & 25-30m Hangs): Native multi-core Rust KN5-to-GLB importer & exporter (up to 8 CPU threads, zero ASCII OBJ round-trip, zero Blender needed for unencrypted files), adaptive preview triangle & texture budgeting so mega-tracks never crash with STATUS_BREAKPOINT, zero-RAM disk export for 500 MB+ tracks, and responsive 4-minute fallback timeout
@@ -9,14 +17,14 @@
 
 > version 1.0.65
 
-- New (100% Free): Unity Bundle Importer — open unencrypted Unity AssetBundles (.bundle / .unity3d, Unity 2019 through Unity 6, including No Limit Drag Racing 2) natively in-app with LZ4/LZ4HC/LZMA decompression, Android ETC2/ASTC/DXT texture decoding, instant 3D preview, 1-step drag-and-drop, Folder Browser mode, and GLB/FBX/OBJ/PNG export
+- New (100% Free): Unity Bundle Importer â€” open unencrypted Unity AssetBundles (.bundle / .unity3d, Unity 2019 through Unity 6, including No Limit Drag Racing 2) natively in-app with LZ4/LZ4HC/LZMA decompression, Android ETC2/ASTC/DXT texture decoding, instant 3D preview, 1-step drag-and-drop, Folder Browser mode, and GLB/FBX/OBJ/PNG export
 - Improved: Clicking the top-right X now quits Autoverse Hub cleanly by default (Close to System Tray is now OFF unless enabled in Settings) and removed the redundant Power button from the Home Profile card
 - Performance & Reliability: Fixed background cloud sync listeners to cut Firestore reads by 99%+, keeping announcements, presence, and leaderboards snappy and reliable
 
 > version 1.0.64
 
 - New: Full Frost Bento UI redesign across the entire Hub with Frost Light and 1-click Obsidian Dark themes, bespoke duotone icons, bubbly spring hover animations, slanted action pills, and floating macOS-style scrollbars
-- New: Customizable Shortcuts card on Home — click + to pin up to 6 of your favorite Free, Pro, Game, or Community tools
+- New: Customizable Shortcuts card on Home â€” click + to pin up to 6 of your favorite Free, Pro, Game, or Community tools
 - New: Personal Profile dashboard rows showing live Discord link status, Autoverse Pass remaining time, and 1-click Developer Chat access
 - Improved: Redesigned tabbed Settings workspace (Account, Interface, System, Audio, Files & Logs) and structured Release Notes cards
 - Improved: Unified Frost Bento polish across TunePull, YouTube & Audio Cutter, Discord Video Shrinker, Roblox Texture Prep, Import Probe, Private Notes, A-Chassis Tuner, PC Optimizer, Auto-Color Studio, A-Chassis Prep, Car Animations, Track Studio, Developer Chat, and Suggestions
@@ -25,12 +33,12 @@
 
 > version 1.0.63
 
-- New (100% Free): YouTube & Audio Cutter + Discord Soundboard — paste any YouTube/SoundCloud link or drop a local video/audio file, pick an exact range on the visual timeline, and export only that clip as 1080p/720p MP4, <=10 MB Discord MP4, <=5s/<=512 KB Discord Soundboard MP3, 320k MP3, Roblox/FiveM OGG, or lossless WAV
-- New (100% Free): Discord Video Shrinker — 1-click two-pass H.264 compression to fit 10 MB (Free), 25 MB, or 50 MB Discord limits with optional resolution downscaling
-- New (100% Free): Roblox Texture Prep — batch-convert DDS/TGA/BMP/WEBP/PNG textures to Roblox-ready <=1024px PNGs in one click
-- New: TunePull Quality & Format Picker + Multi-Song Queue — choose MP3, M4A, OGG, WAV, or FLAC + bitrate (320k/256k/192k/128k) for audio, or Best (up to 4K), 1080p, 720p, or 480p for MP4 video, plus YouTube/SoundCloud playlist expansion (up to 50 tracks)
+- New (100% Free): YouTube & Audio Cutter + Discord Soundboard â€” paste any YouTube/SoundCloud link or drop a local video/audio file, pick an exact range on the visual timeline, and export only that clip as 1080p/720p MP4, <=10 MB Discord MP4, <=5s/<=512 KB Discord Soundboard MP3, 320k MP3, Roblox/FiveM OGG, or lossless WAV
+- New (100% Free): Discord Video Shrinker â€” 1-click two-pass H.264 compression to fit 10 MB (Free), 25 MB, or 50 MB Discord limits with optional resolution downscaling
+- New (100% Free): Roblox Texture Prep â€” batch-convert DDS/TGA/BMP/WEBP/PNG textures to Roblox-ready <=1024px PNGs in one click
+- New: TunePull Quality & Format Picker + Multi-Song Queue â€” choose MP3, M4A, OGG, WAV, or FLAC + bitrate (320k/256k/192k/128k) for audio, or Best (up to 4K), 1080p, 720p, or 480p for MP4 video, plus YouTube/SoundCloud playlist expansion (up to 50 tracks)
 - New: Once-per-update "What's New" welcome card on launch with 1-click shortcuts straight into the newest free tools
-- Performance: Major background CPU/GPU & RAM reduction — Autoverse Hub now pauses canvas weather effects, background video, CSS animations, and FPS polling the moment you switch to Chrome or another app, and skips spawning unused background windows (~150-250 MB RAM saved on boot)
+- Performance: Major background CPU/GPU & RAM reduction â€” Autoverse Hub now pauses canvas weather effects, background video, CSS animations, and FPS polling the moment you switch to Chrome or another app, and skips spawning unused background windows (~150-250 MB RAM saved on boot)
 - Fixed: Eliminated repeated background license verification bursts and noisy browser console reports
 
 > version 1.0.62
@@ -93,23 +101,23 @@
 
 > version 1.0.57
 
-- New: both converters take a whole folder now — Add folder… in the Image Converter queues every image inside a folder and its subfolders, and Add a whole folder… in the DDS Converter does the same for .dds textures, so a texture dump no longer has to be picked file by file
+- New: both converters take a whole folder now â€” Add folderâ€¦ in the Image Converter queues every image inside a folder and its subfolders, and Add a whole folderâ€¦ in the DDS Converter does the same for .dds textures, so a texture dump no longer has to be picked file by file
 - New: textures that share a file name in different folders are kept apart when they are saved (diffuse.png and diffuse (2).png), instead of one overwriting the other
-- Fixed: textures saved from the converters and from Export textures come out in the colours you see on the model — the save was reading DDS files with a different reader from the preview, which could change the colours on the way out; BC7, BC4, BC5 and unusually sized DDS files used to be skipped there and now save too
+- Fixed: textures saved from the converters and from Export textures come out in the colours you see on the model â€” the save was reading DDS files with a different reader from the preview, which could change the colours on the way out; BC7, BC4, BC5 and unusually sized DDS files used to be skipped there and now save too
 - Fixes & performance improvements
 
 > version 1.0.56
 
-- Fixed: the DDS converter no longer reports Failed on DDS textures it used to reject — BC7, BC4, BC5 and the other common DirectX formats now convert to PNG instead of stopping at the unsupported-format error
+- Fixed: the DDS converter no longer reports Failed on DDS textures it used to reject â€” BC7, BC4, BC5 and the other common DirectX formats now convert to PNG instead of stopping at the unsupported-format error
 - New: Settings offers Copy login link while a Discord login is open, so the sign-in can be finished in whichever browser you actually use
 - Fixed: closing the Discord login window clears its spinner and message instead of leaving the button stuck on Linking
 - Fixes & performance improvements
 
 > version 1.0.55
 
-- Fixed: the AO baker no longer sits on "Loading …" forever when a model fails to load — it now says which file could not be opened and why, and gives up after 45 seconds instead of waiting indefinitely
-- New: the GTA importer takes .zip and .oiv mods as well as .rpf — the archive is unpacked for you and the right folder is found automatically, no manual extraction step
-- New: pick a folder of loose .yft and .ytd files and the importer reads the cars straight off disk — works with FiveM resources and any addon you have already unpacked, and needs no archive and no CodeWalker engine
+- Fixed: the AO baker no longer sits on "Loading â€¦" forever when a model fails to load â€” it now says which file could not be opened and why, and gives up after 45 seconds instead of waiting indefinitely
+- New: the GTA importer takes .zip and .oiv mods as well as .rpf â€” the archive is unpacked for you and the right folder is found automatically, no manual extraction step
+- New: pick a folder of loose .yft and .ytd files and the importer reads the cars straight off disk â€” works with FiveM resources and any addon you have already unpacked, and needs no archive and no CodeWalker engine
 - Fixes & performance improvements
 
 > version 1.0.54
@@ -122,7 +130,7 @@
 
 > version 1.0.52
 
-- New: Settings now asks for the email you bought with on lava.top — use the same address you paid with, that is how a renewal gets matched to your account
+- New: Settings now asks for the email you bought with on lava.top â€” use the same address you paid with, that is how a renewal gets matched to your account
 - Fixes & performance improvements
 
 > version 1.0.51
@@ -141,16 +149,16 @@
 > version 1.0.49
 
 - Performance: model previews redraw at 30fps and at a slightly lower resolution on high-DPI screens, so a parked car no longer keeps your GPU busy
-- Performance: the ambient wash no longer animates behind the glass panels, and the panels blur less — the hub now draws far less of your GPU while it is open
+- Performance: the ambient wash no longer animates behind the glass panels, and the panels blur less â€” the hub now draws far less of your GPU while it is open
 - PC Optimizer: the undo .bat is written as soon as the screen opens, before anything is applied
 - Fixes & performance improvements
 
 > version 1.0.47
 
 
-- New: Import Probe — read any file's header, byte order and hex, then copy a report
+- New: Import Probe â€” read any file's header, byte order and hex, then copy a report
 - New: rFactor 2 / Le Mans Ultimate .mas and RaceRoom .gmt import without extra tools
-- New: Turntable export — 4, 8 or 12 angles, zipped
+- New: Turntable export â€” 4, 8 or 12 angles, zipped
 - New: files are matched by their header, not their extension
 - New: Forza Motorsport and Midnight Club: LA files are read or explained instead of failing
 - Fixed: a taken name can no longer lock the welcome screen
