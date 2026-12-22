@@ -1,7 +1,11 @@
+> version 1.0.70
+
+- Fixed (GTA V Importer Setup): Resolved Windows Access Denied (WinError 5) and false package-setup failures when upgrading or repairing the conversion engine's binary GTA V decoder packages
+
 > version 1.0.69
 
-- Fixed (GTA V Importer — Blender 5.2 / Python 3.13): Automatically mounts the matching Sollumz runtime packages before enabling the importer addon so GTA V .yft/.ytd imports work out-of-the-box on Blender 5.2 without "missing its conversion packages" errors
-- Fixed (GTA V Importer — Binary .yft/.ydr Imports): Ensures the binary GTA V decoder package (pymateria) is installed and verified alongside szio, with automatic headless self-heal and accurate Test My Setup diagnostics — fixes valid unencrypted .yft vehicles failing with "no mesh objects found in model"
+- Fixed (GTA V Importer): Automatically mounts matching conversion engine runtime packages on newer engine versions so GTA V .yft/.ytd imports work out-of-the-box without "missing its conversion packages" errors
+- Fixed (GTA V Importer — Binary .yft/.ydr Imports): Ensures the binary GTA V decoder packages are installed and verified automatically, with headless self-heal and accurate Test My Setup diagnostics — fixes valid unencrypted .yft vehicles failing with "no mesh objects found in model"
 
 > version 1.0.68
 
@@ -21,7 +25,7 @@
 
 > version 1.0.66
 
-- Fixed (KN5 Big Tracks & 25-30m Hangs): Native multi-core Rust KN5-to-GLB importer & exporter (up to 8 CPU threads, zero ASCII OBJ round-trip, zero Blender needed for unencrypted files), adaptive preview triangle & texture budgeting so mega-tracks never crash with STATUS_BREAKPOINT, zero-RAM disk export for 500 MB+ tracks, and responsive 4-minute fallback timeout
+- Fixed (KN5 Big Tracks & 25-30m Hangs): Native multi-core Rust KN5-to-GLB importer & exporter (up to 8 CPU threads, zero ASCII OBJ round-trip, zero external engine needed for unencrypted files), adaptive preview triangle & texture budgeting so mega-tracks never crash with STATUS_BREAKPOINT, zero-RAM disk export for 500 MB+ tracks, and responsive 4-minute fallback timeout
 - Fixed (WebGL Crash-Proofing): Added safe WebGL initialization with automatic low-overhead retry, context-loss recovery, and an inline Frost Bento fallback card so older or hybrid GPUs can keep using every Rust converter/exporter without crashing the Hub
 - New (100% Free): Gear Ratio & Top Speed Calculator with tire sizing, redline, 4 presets, interactive RPM-vs-Speed shift-drop chart, and 1-click Copy for Roblox A-Chassis Lua and Assetto Corsa drivetrain.ini
 - New (Games): Apex Drift (60 FPS midnight arcade drift runner with 3 circuits, 3 car specs, combo multipliers, skid marks, smoke & WebAudio engine synth) and Apex Lights (F1 5-red-lights launch reaction challenge with jump-start detection & history chart)
