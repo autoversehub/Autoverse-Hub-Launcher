@@ -1,3 +1,8 @@
+> version 1.0.69
+
+- Fixed (GTA V Importer — Blender 5.2 / Python 3.13): Automatically mounts the matching Sollumz runtime packages before enabling the importer addon so GTA V .yft/.ytd imports work out-of-the-box on Blender 5.2 without "missing its conversion packages" errors
+- Fixed (GTA V Importer — Binary .yft/.ydr Imports): Ensures the binary GTA V decoder package (pymateria) is installed and verified alongside szio, with automatic headless self-heal and accurate Test My Setup diagnostics — fixes valid unencrypted .yft vehicles failing with "no mesh objects found in model"
+
 > version 1.0.68
 
 - New (100% Free): Roblox ToS Safety Scanner inside Roblox Texture Prep — scans texture packs locally for QR codes, off-platform links, phone numbers, and risky text before upload, and exports a clean ToS-safe copy without touching your originals
