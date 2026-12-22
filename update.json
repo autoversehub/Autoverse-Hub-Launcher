@@ -1,19 +1,11 @@
 {
-    "version":  "1.0.67",
-    "notes":  "Read The System Changelog!",
-    "pub_date":  "2026-12-19T16:57:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjUzak1xTWNOVDhvVWljMkczeHhDc2RzSDQ3TFVWd1cwdWpBV2RaMDBUcStlS3ZXeGI3WkFvS3A5dHdpWkNtZHZ4MEgxU09nMVlqOUxFQjE3V2Y5WlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5MDQ1CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNjdfeDY0LXNldHVwLmV4ZQpCd294eURHcnZMN0lEWmxMeVl6dklBem1WMTc0MFF5UkF1YWNiTGZJU2RnL2pSMDlWMFhmU0s3aWNNY3lESjRDbnFYaFhNc0pESjVZSXNxMXFtSFpDdz09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.67/Autoverse.Hub_1.0.67_x64-setup.exe"
-                                         },
-                      "darwin-aarch64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjhZK3NkTytZVGVnblVQSTdNVWxGOGxmWCttdGVTaUxZQms4UVRKSDZJc281OUY5bkg0Q3ZJS3owZ1NoOEF5SUEySU9GdkhxejJNeVNXRVNLYlhheHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5MDYxCWZpbGU6QXV0b3ZlcnNlIEh1Yi5hcHAudGFyLmd6ClNOc1FTWExudXJCZW16TTViRkZFY2NObThvT0pjWlBEcHZ2VWFZRTVkcm9FaVVaRjJVS0NMZzhzRUk1aTVjcDh4dnQ3Vi9VNnhYRHVmRFFxcGlnMUN3PT0K",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.67/Autoverse.Hub.app.tar.gz"
-                                         },
-                      "darwin-x86_64":  {
-                                            "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjhZK3NkTytZVGVnblVQSTdNVWxGOGxmWCttdGVTaUxZQms4UVRKSDZJc281OUY5bkg0Q3ZJS3owZ1NoOEF5SUEySU9GdkhxejJNeVNXRVNLYlhheHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk5MDYxCWZpbGU6QXV0b3ZlcnNlIEh1Yi5hcHAudGFyLmd6ClNOc1FTWExudXJCZW16TTViRkZFY2NObThvT0pjWlBEcHZ2VWFZRTVkcm9FaVVaRjJVS0NMZzhzRUk1aTVjcDh4dnQ3Vi9VNnhYRHVmRFFxcGlnMUN3PT0K",
-                                            "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.67/Autoverse.Hub.app.tar.gz"
-                                        }
-                  }
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNnlJSGhvTHpwQ0JvcDlsclJGWWx6eTluOTZxVFVETWt3WlphNlVKWnY4TDNSdENENnNXOUx5UTBzTWNnZy80NlFJbE14d2s1dGF6ek9XbkxabTRHK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ1NDY5CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNjhfeDY0LXNldHVwLmV4ZQpzZks5MEpkcG1rbzM1OXNBTnZnTW1CZFRqdkJUb3ZMVDk0bzlaOFlhaDVPUmZjdTJ2cUx2blZFSk92a2laVnBHV3hnN0pmR0NscDU5TklmV1FHZUVEdz09Cg==",
+                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.68/Autoverse.Hub_1.0.68_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-22T13:19:10Z",
+    "version":  "1.0.68",
+    "notes":  "Read The System Changelog!"
 }
