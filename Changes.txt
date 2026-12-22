@@ -1,3 +1,8 @@
+> version 1.0.71
+
+- Fixed (GTA V Exporter — Roblox Studio Livery Alignment): Automatically bakes secondary GTA V livery UV channels into UV0 per polygon so police liveries and wraps align cleanly in Roblox Studio without stretching or flipping
+- Fixed (GTA V Exporter — Roblox Studio FBX Textures & Colors): Automatically strips GTA V damage/dirt vertex color channels (eliminating pink/brown/green smears) and ensures exported FBX models embed real PNG textures instead of unsupported DDS files
+
 > version 1.0.70
 
 - Fixed (GTA V Importer Setup): Resolved Windows Access Denied (WinError 5) and false package-setup failures when upgrading or repairing the conversion engine's binary GTA V decoder packages
