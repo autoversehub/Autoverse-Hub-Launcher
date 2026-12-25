@@ -1,3 +1,11 @@
+> version 1.0.72
+
+- Fixed (KN5 Importer & A-Chassis Prep): Preserves separate named car parts instead of merging into one mesh, tags wheel/steer dummies so FL/FR/RL/RR detection works cleanly, filters out low-res AC junk meshes (low-res cockpit, blur wheels, shadow planes, colliders, damage glass), and defaults non-metal materials to matte so plastic wings stop looking metallic
+- New (Track Studio for Roblox): Added 1-click Roblox texture limit presets (1024px, 512px, or Original) to downscale 4K track maps automatically, plus automatic UV layout repair (missing UV recovery, UV0 promotion, NaN/Inf cleanup, and integer re-centering of huge tiled road UVs)
+- Fixed (Auto-Color Studio): Exported GLBs now embed real solid-color textures with clean named materials and preserve original model scale, uses the native Save dialog, and the generated Roblox Studio Luau script now clears SurfaceAppearance and TextureID so paint applies immediately
+- New (A-Chassis Tune Builder & data.acd Inspector): Added native A-Chassis 1.5 and 1.6 Tune module export support alongside 1.7.2 with a 1-click version selector
+- Fixed (AO Baker): Resolved the false "Please upload a model (GLB) first" message when opening models via the native file picker and fixed "Error: No valid selected objects" on hidden or degenerate sub-meshes
+
 > version 1.0.71
 
 - Fixed (GTA V Exporter — Roblox Studio Livery Alignment): Automatically bakes secondary GTA V livery UV channels into UV0 per polygon so police liveries and wraps align cleanly in Roblox Studio without stretching or flipping
