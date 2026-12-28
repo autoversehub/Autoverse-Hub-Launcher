@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.73",
-    "notes":  "Read The System Changelog!",
-    "pub_date":  "2026-12-28T12:24:25Z",
+    "version":  "1.0.74",
+    "notes":  "- Fixed (GLB Exporter): Preserves all file-backed textures during GLB export instead of stripping freshly written PNGs, so exported GTA V and vehicle models keep every texture in Roblox Studio\n- Fixed (GTA V Importer): Automatically strips all remaining collision bound hulls (Bound Poly Mesh / Bound Geometry primitives) in addition to .col objects so solid grey collision boxes no longer wrap exported vehicles",
+    "pub_date":  "2026-12-28T17:41:20Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNi84Zm1QUEJhaUV2WTBOVFBmZWZ6RWQ3bEpQUW5TK3VFRkErUkcxclprMDRIcGtLU2hwM1ZhN1hZQ2FjY09IeENQcU40cllnWmxIL1h3Q3ROZmgvSHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYwNTU4CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzNfeDY0LXNldHVwLmV4ZQp3R1Q1UG1tUmdTUktVMUFsRW92b0RLRkIxSWRWd0tSUDdjWlNDWmViQ0piR2ZueUpVZVpodFhvVTlMNkhXSW1iTnZGQTl5WmlGYlZsa3QyL2JscDdBdz09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.73/Autoverse.Hub_1.0.73_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNno4enVHNEtBSGZPRGV5bzNHdE5GMy9EeHA0Z2RDVkFjVW9RdlAzek05TGxXNDJsUGFuSS94V2NTMTRvQ1JqajJXYlNZUWxoM3V1a01GY3BzbkpTMFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5NjA4CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzRfeDY0LXNldHVwLmV4ZQpFMVJ0Z3FXMFAyN083WVJvMDkwaWZTRi9ETEU3RkE0M3YrYTBnRW1jRUJ2bUIrY3VQU2txWGpPZ2JYSXErRGR6OW44RVVxdDNjZGM3aXJVd2hVK2FEZz09Cg==",
+                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.74/Autoverse.Hub_1.0.74_x64-setup.exe"
                                          }
                   }
 }
