@@ -1,3 +1,11 @@
+> version 1.0.73
+
+- New (Auto-Color Studio): Added 1-Click Repaintable Body mode for Roblox — neutralizes body paint into an Overlay AO shadow mask with adjustable shadow strength so changing MeshPart.Color repaints your car to any color while keeping AO shading intact, plus BodyPaint CollectionService tagging in the Studio script
+- Fixed (GTA V Importer): Automatically strips empty zero-vertex geometry entries from exported .yft and .ydr vehicles so packs that previously failed with "Geometry has no vertices" now import cleanly with all textures
+- Fixed (A-Chassis Tune Builder): Fixed A-Chassis 1.5 and 1.6 Tune module exports (proper stud dimensions for WeightBSize, correct BrakeForce and BrakeBias mapping, and all required Drive, Turbo, Supercharger, Electric, VVL, and control keys)
+- Fixed (KN5 Importer & 3D Preview): Strips broken or unloaded texture nodes before GLB export to prevent viewer "reading 'uri'" load errors, and automatically clears partial or empty fallback caches on interrupted or encrypted .kn5 files
+- Fixed (Forza Horizon Importer): Skips bone skeleton rig files (*_skeleton.modelbin) during folder scans and shows a clear prompt to select the car body model instead of failing with a generic exit error
+
 > version 1.0.72
 
 - Fixed (KN5 Importer & A-Chassis Prep): Preserves separate named car parts instead of merging into one mesh, tags wheel/steer dummies so FL/FR/RL/RR detection works cleanly, filters out low-res AC junk meshes (low-res cockpit, blur wheels, shadow planes, colliders, damage glass), and defaults non-metal materials to matte so plastic wings stop looking metallic
