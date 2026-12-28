@@ -1,3 +1,8 @@
+> version 1.0.74
+
+- Fixed (GLB Exporter): Preserves all file-backed textures during GLB export instead of stripping freshly written PNGs, so exported GTA V and vehicle models keep every texture in Roblox Studio
+- Fixed (GTA V Importer): Automatically strips all remaining collision bound hulls (Bound Poly Mesh / Bound Geometry primitives) in addition to .col objects so solid grey collision boxes no longer wrap exported vehicles
+
 > version 1.0.73
 
 - New (Auto-Color Studio): Added 1-Click Repaintable Body mode for Roblox — neutralizes body paint into an Overlay AO shadow mask with adjustable shadow strength so changing MeshPart.Color repaints your car to any color while keeping AO shading intact, plus BodyPaint CollectionService tagging in the Studio script
