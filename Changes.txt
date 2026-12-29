@@ -1,3 +1,9 @@
+> version 1.0.75
+
+- New (100% Free): Universal Engine Sound Studio — build Roblox engine sound plugins for A-Chassis 1.5 (6.52S2 / 6C), 1.6.3, 1.7.2, and generic DriveSeat with a live RPM rev audition player, 5 starter presets, click-free seamless loop WAV exporter, and folder loudness scanner
+- New (100% Free): Light & ELS Rig Studio — auto-detect headlights, taillights, brakes, reverse lights, blinkers, and emergency ELS lightbars on any 3D car, preview 5 strobe patterns live in 3D with click/brush tagging, and export a universal A-Chassis & DriveSeat Luau light rig
+- Improved (Security): Hardened local media file reading with a strict media extension allowlist and blocked executable/traversal filenames when saving sibling export files
+
 > version 1.0.74
 
 - Fixed (GLB Exporter): Preserves all file-backed textures during GLB export instead of stripping freshly written PNGs, so exported GTA V and vehicle models keep every texture in Roblox Studio
