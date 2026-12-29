@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.74",
-    "notes":  "- Fixed (GLB Exporter): Preserves all file-backed textures during GLB export instead of stripping freshly written PNGs, so exported GTA V and vehicle models keep every texture in Roblox Studio\n- Fixed (GTA V Importer): Automatically strips all remaining collision bound hulls (Bound Poly Mesh / Bound Geometry primitives) in addition to .col objects so solid grey collision boxes no longer wrap exported vehicles",
-    "pub_date":  "2026-12-28T17:41:20Z",
+    "version":  "1.0.75",
+    "notes":  "- New (100% Free): Universal Engine Sound Studio — build Roblox engine sound plugins for A-Chassis 1.5 (6.52S2 / 6C), 1.6.3, 1.7.2, and generic DriveSeat with a live RPM rev audition player, 5 starter presets, click-free seamless loop WAV exporter, and folder loudness scanner\n- New (100% Free): Light \u0026 ELS Rig Studio — auto-detect headlights, taillights, brakes, reverse lights, blinkers, and emergency ELS lightbars on any 3D car, preview 5 strobe patterns live in 3D with click/brush tagging, and export a universal A-Chassis \u0026 DriveSeat Luau light rig\n- Improved (Security): Hardened local media file reading with a strict media extension allowlist and blocked executable/traversal filenames when saving sibling export files",
+    "pub_date":  "2026-12-29T22:27:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNno4enVHNEtBSGZPRGV5bzNHdE5GMy9EeHA0Z2RDVkFjVW9RdlAzek05TGxXNDJsUGFuSS94V2NTMTRvQ1JqajJXYlNZUWxoM3V1a01GY3BzbkpTMFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5NjA4CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzRfeDY0LXNldHVwLmV4ZQpFMVJ0Z3FXMFAyN083WVJvMDkwaWZTRi9ETEU3RkE0M3YrYTBnRW1jRUJ2bUIrY3VQU2txWGpPZ2JYSXErRGR6OW44RVVxdDNjZGM3aXJVd2hVK2FEZz09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.74/Autoverse.Hub_1.0.74_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjhPNmlVcW1oKy9BaU4wUldtazB0Z2NzWDNKZVlmbTQ4Wnl5OEtZOUg1WlZkUjVZdHRGL0d5M2V0dDVqWU5FUkc0anJ5L0R5cEhqOVlqb3RrUGFzWnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgzMTU3CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzVfeDY0LXNldHVwLmV4ZQp3WGdTdTl4N0sraUoreVlWZnEzS2o1T21XN3duaGhDL2VrUUsvK0hvWklVMlg2Z2RFM0ExT01jZXFlNWc4RW9NazU5QmZ3bHBOQzFzMTdUODErY2RDUT09Cg==",
+                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.75/Autoverse.Hub_1.0.75_x64-setup.exe"
                                          }
                   }
 }
