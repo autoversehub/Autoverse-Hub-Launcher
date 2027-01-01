@@ -1,11 +1,6 @@
 {
-    "version":  "1.0.75",
-    "notes":  "- New (100% Free): Universal Engine Sound Studio — build Roblox engine sound plugins for A-Chassis 1.5 (6.52S2 / 6C), 1.6.3, 1.7.2, and generic DriveSeat with a live RPM rev audition player, 5 starter presets, click-free seamless loop WAV exporter, and folder loudness scanner\n- New (100% Free): Light \u0026 ELS Rig Studio — auto-detect headlights, taillights, brakes, reverse lights, blinkers, and emergency ELS lightbars on any 3D car, preview 5 strobe patterns live in 3D with click/brush tagging, and export a universal A-Chassis \u0026 DriveSeat Luau light rig\n- Improved (Security): Hardened local media file reading with a strict media extension allowlist and blocked executable/traversal filenames when saving sibling export files",
-    "pub_date":  "2026-12-29T22:27:11Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjRodTNteEtyUmZSVUhxUS82aWRlZnM0aVc1SkVubWc2d0pac3g2cTk0eE80aklUYWdRZktGNmFWTXRtdWVZeWNpakNsek9qRmduNmZRZzRZcmNrYUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgzMTU2CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzVfeDY0X2VuLVVTLm1zaQpnVGcyYlZ2NFdXTmRiQ0VyTHNlRVpUbVU5dk15d3U4SlphUERJbzhmNm1hbVFhR0IwV205aEl1bHJ3T252bTNtb0ZlenA3S2ozeTh4eHF4d0pqTXFCZz09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.75/Autoverse.Hub_1.0.75_x64_en-US.msi"
-                                         }
-                  }
+    "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.76/Autoverse.Hub_1.0.76_x64_en-US.msi",
+    "version":  "1.0.76",
+    "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjJ6UXBzZ1U2V3h4WHNvK0t0WFVWM2diNUYwcWVzVzZYMllyVWRkMXpiYjBWRDJJaG81ZFVXVXgyVGZjdktaOXRBcDFLYTJRb3d6Z3RNcjRyeGMrR1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MDE0CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzZfeDY0X2VuLVVTLm1zaQpQTVFPS2oyZlBuZytqUWwyRXdFQjBoVDdwYkZTK3RZYkl0V1NYT2tGaUlXVUZ6ODVrYWc3TU9FZmtkZWNNdjJSQlpEVU42UmUybnBmTDhpdCtnQUhCZz09Cg==",
+    "notes":  "Signed MSI recovery installer for Autoverse Hub v1.0.76."
 }
