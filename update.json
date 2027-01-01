@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNng2RCt5Z001R2xteG9yQUpHOW9sUnU4NzB0UzdWcFA3cCtLL3NvWUQ5VVNNNnJiYW9XU2Y0SHdBVVFtcDhTMVJjYkhvckF2VkxjeCtEZTQ3b3pHand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MDE1CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzZfeDY0LXNldHVwLmV4ZQplb093cVlqbm1aa1orY0ZmVlQrdThQTU93d280clhoeDBMcStnT0s1amdHT1phVzgrSmFiVm1hWWIxTlRlYnI5OFcwbVhnQ010b01FYnhsdU1qa0tCUT09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.76/Autoverse.Hub_1.0.76_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNndvRUFKU1F5c0dZdW9HTlYzT0ZPdkN4dzV1MVRLVjJFeWw0S0hiV3l6cDh5YWE3OHM2L1k0MjNib00vRU5TSFdYTTE0NlJWbUc3dTVzbWp2cVJlM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQ2Nzc3CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzdfeDY0LXNldHVwLmV4ZQpXQ3FRT0w5c0YreG1GSVpWNGUyNDlnT1hMRDcwS3dCQ3paZ0tqQlRaRjBka1BFUDdvaG5pbzVlNGdsWnNLaVl0SXh4VWdRenRCV2VwdklPc2pQdXFEUT09Cg==",
+                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.77/Autoverse.Hub_1.0.77_x64-setup.exe"
                                          }
                   },
-    "pub_date":  "2027-01-01T15:24:29Z",
-    "version":  "1.0.76",
-    "notes":  "Roblox Texture Shield (offline OCR scanner \u0026 scrubber) and KN5 3D preview GLB URI crash fix."
+    "pub_date":  "2027-01-01T23:41:26Z",
+    "version":  "1.0.77",
+    "notes":  "Interactive 3D Multi-Part Knife Cutter, GTA IV material-split .wft importer, Engine Sound URL auto-slicer, Autoverse Pass verify burst fix, and cleaner error codes."
 }
