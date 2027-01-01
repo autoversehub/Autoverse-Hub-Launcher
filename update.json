@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.75",
-    "notes":  "- New (100% Free): Universal Engine Sound Studio — build Roblox engine sound plugins for A-Chassis 1.5 (6.52S2 / 6C), 1.6.3, 1.7.2, and generic DriveSeat with a live RPM rev audition player, 5 starter presets, click-free seamless loop WAV exporter, and folder loudness scanner\n- New (100% Free): Light \u0026 ELS Rig Studio — auto-detect headlights, taillights, brakes, reverse lights, blinkers, and emergency ELS lightbars on any 3D car, preview 5 strobe patterns live in 3D with click/brush tagging, and export a universal A-Chassis \u0026 DriveSeat Luau light rig\n- Improved (Security): Hardened local media file reading with a strict media extension allowlist and blocked executable/traversal filenames when saving sibling export files",
-    "pub_date":  "2026-12-29T22:27:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNjhPNmlVcW1oKy9BaU4wUldtazB0Z2NzWDNKZVlmbTQ4Wnl5OEtZOUg1WlZkUjVZdHRGL0d5M2V0dDVqWU5FUkc0anJ5L0R5cEhqOVlqb3RrUGFzWnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgzMTU3CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzVfeDY0LXNldHVwLmV4ZQp3WGdTdTl4N0sraUoreVlWZnEzS2o1T21XN3duaGhDL2VrUUsvK0hvWklVMlg2Z2RFM0ExT01jZXFlNWc4RW9NazU5QmZ3bHBOQzFzMTdUODErY2RDUT09Cg==",
-                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.75/Autoverse.Hub_1.0.75_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb3d2TjE4K3dNNng2RCt5Z001R2xteG9yQUpHOW9sUnU4NzB0UzdWcFA3cCtLL3NvWUQ5VVNNNnJiYW9XU2Y0SHdBVVFtcDhTMVJjYkhvckF2VkxjeCtEZTQ3b3pHand3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE3MDE1CWZpbGU6QXV0b3ZlcnNlIEh1Yl8xLjAuNzZfeDY0LXNldHVwLmV4ZQplb093cVlqbm1aa1orY0ZmVlQrdThQTU93d280clhoeDBMcStnT0s1amdHT1phVzgrSmFiVm1hWWIxTlRlYnI5OFcwbVhnQ010b01FYnhsdU1qa0tCUT09Cg==",
+                                             "url":  "https://github.com/autoversehub/Autoverse-Hub-Launcher/releases/download/v1.0.76/Autoverse.Hub_1.0.76_x64-setup.exe"
                                          }
-                  }
+                  },
+    "pub_date":  "2027-01-01T15:24:29Z",
+    "version":  "1.0.76",
+    "notes":  "Roblox Texture Shield (offline OCR scanner \u0026 scrubber) and KN5 3D preview GLB URI crash fix."
 }
