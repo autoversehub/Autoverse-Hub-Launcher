@@ -1,3 +1,8 @@
+> version 1.0.76
+
+- New (100% Free): Roblox Texture Shield — offline OCR scanner and auto-scrubber that detects emails, phone numbers, websites/URLs, Discord/social handles, and engine-bay stickers on GLB, KN5, images, or texture folders and scrubs them via Paint Blend, Heavy Blur, or Solid Blackout with live manual redaction boxes
+- Fixed (KN5 3D Preview & GLB Exporter): Sanitizes dangling texture and WebP references inside exported GLBs and recurses into shader node groups so 3D previews no longer fail with "Cannot read properties of undefined (reading 'uri')"
+
 > version 1.0.75
 
 - New (100% Free): Universal Engine Sound Studio — build Roblox engine sound plugins for A-Chassis 1.5 (6.52S2 / 6C), 1.6.3, 1.7.2, and generic DriveSeat with a live RPM rev audition player, 5 starter presets, click-free seamless loop WAV exporter, and folder loudness scanner
