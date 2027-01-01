@@ -1,3 +1,11 @@
+> version 1.0.77
+
+- New (Roblox Triangle Splitter): Interactive 3D Multi-Part Knife Cutter — click any part in 3D, draw multiple cut lines across multiple parts with 15-degree Shift snapping and live 3D cut planes, undo/queue edits, and apply every cut cleanly in one pass with optional auto-split
+- Fixed (GTA IV Importer): Full drawable and shader parsing for ZModeler, OpenIV, and EFLC .wft vehicles, automatic collision hull and LOD shell removal, and per-material split GLB output with embedded textures
+- New (Universal Engine Sound Studio): Import raw engine sound from a link with automatic 4-band RPM loop slicing (idle, low, mid, high) and click-free seamless WAV export
+- Fixed (Account & Licensing): Deduplicated Autoverse Pass verification on login and launch with improved server rate-limit handling so Pass holders no longer see false denied checks
+- Improved (Error Reporting): Cleaner, specific error codes across tools and sync services
+
 > version 1.0.76
 
 - New (100% Free): Roblox Texture Shield — offline OCR scanner and auto-scrubber that detects emails, phone numbers, websites/URLs, Discord/social handles, and engine-bay stickers on GLB, KN5, images, or texture folders and scrubs them via Paint Blend, Heavy Blur, or Solid Blackout with live manual redaction boxes
@@ -73,7 +81,7 @@
 
 - New (100% Free): Unity Bundle Importer — open unencrypted Unity AssetBundles (.bundle / .unity3d, Unity 2019 through Unity 6, including No Limit Drag Racing 2) natively in-app with LZ4/LZ4HC/LZMA decompression, Android ETC2/ASTC/DXT texture decoding, instant 3D preview, 1-step drag-and-drop, Folder Browser mode, and GLB/FBX/OBJ/PNG export
 - Improved: Clicking the top-right X now quits Autoverse Hub cleanly by default (Close to System Tray is now OFF unless enabled in Settings) and removed the redundant Power button from the Home Profile card
-- Performance & Reliability: Fixed background cloud sync listeners to cut Firestore reads by 99%+, keeping announcements, presence, and leaderboards snappy and reliable
+- Performance & Reliability: Fixed background cloud sync listeners to cut database reads by 99%+, keeping announcements, presence, and leaderboards snappy and reliable
 
 > version 1.0.64
 
